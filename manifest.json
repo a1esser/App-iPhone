@@ -1,0 +1,9 @@
+{
+  "name": "Моя тетрадь — декабрь 2026",
+  "short_name": "Моя тетрадь",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f1ec",
+  "theme_color": "#f6eee8",
+  "lang": "ru"
+}
